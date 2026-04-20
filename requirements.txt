@@ -1,0 +1,5 @@
+pandas
+numpy
+matplotlib
+apache-airflow-providers-http
+apache-airflow-providers-postgres

@@ -1,0 +1,16 @@
+version: '3' # Version number, most common is 3 (3.8 is the latest with some extra features)
+services:
+  postgres: # This is the name of the service, you can choose any name you want
+    image: postgres:13
+    container_name: postgres_db
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: 17
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgressql/data # If I stop my application, data should not be lost
+
+volumes:
+  postgres_data: 
